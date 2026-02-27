@@ -6,3 +6,6 @@ Responsável: Agnaldo
 Data: 2026
 Versão: 1.0
 
+Atualização do artefato após solicitação de mudança.
+
+Versão: 1.1
