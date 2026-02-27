@@ -1,0 +1,8 @@
+Projeto de Software – Gerenciamento de Configuração
+
+Artefato do sistema criado para controle de versão.
+
+Responsável: Agnaldo
+Data: 2026
+Versão: 1.0
+
